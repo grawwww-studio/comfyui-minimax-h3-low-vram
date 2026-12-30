@@ -1,6 +1,6 @@
 # MiniMax H3 on 8, 12 and 16 GB cards: two workflows and a table
 
-What fits on a small card, how long it takes on real ones, and what 92 owners of small cards got. Video: VIDEO_URL_SLOT
+What fits on a small card, how long it takes on real ones, and what 92 owners of small cards got. Video: https://youtu.be/j30lf8Jt6HY
 
 No model weights are in this repository.
 
